@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maison Éclat Café — Slow coffee, bright mornings</title>
+  <meta name="description" content="Maison Éclat is a small-batch coffee house and patisserie.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,500&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="navbar navbar-expand-lg fixed-top" id="nav">
+  <div class="container">
+    <a class="navbar-brand brand" href="#top">Maison Éclat</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav" aria-label="Toggle navigation">
+      <i class="bi bi-list"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="menuNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="#story">Our story</a></li>
+        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="#voices">Guests</a></li>
+        <li class="nav-item ms-lg-3"><a class="btn btn-saffron" href="#visit">Reserve a table</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="container position-relative">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7">
+        <p class="hero-note">Small-batch roastery &amp; patisserie, Koregaon Park</p>
+        <h1 class="hero-title">Slow coffee,<br><em>bright</em> mornings.</h1>
+        <p class="hero-lead">Single-origin beans roasted every Tuesday and Friday, croissants laminated by hand at 5 a.m. Pull up a chair and stay awhile.</p>
+        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a href="#menu" class="btn btn-saffron btn-lg">See the menu</a>
+          <a href="#visit" class="btn btn-ghost btn-lg">Find us</a>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="cup-wrap" data-parallax>
+          <img class="cup-img" alt="Latte with leaf art in a white cup"
+               src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80">
+          <svg class="badge-spin" viewBox="0 0 200 200" aria-hidden="true">
+            <defs><path id="circ" d="M100,100 m-76,0 a76,76 0 1,1 152,0 a76,76 0 1,1 -152,0"/></defs>
+            <text><textPath href="#circ">freshly roasted • poured with care • freshly roasted • poured with care •</textPath></text>
+          </svg>
+          <span class="steam s1"></span><span class="steam s2"></span><span class="steam s3"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Espresso</span><span>Pour-over</span><span>Cold brew</span><span>Croissants</span><span>Matcha</span><span>Tarts</span>
+    <span>Espresso</span><span>Pour-over</span><span>Cold brew</span><span>Croissants</span><span>Matcha</span><span>Tarts</span>
+  </div>
+</div>
+
+<!-- STORY -->
+<section class="section" id="story">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <div class="photo-stack">
+          <img class="ph ph-a" loading="lazy" alt="Warm cafe interior with wooden tables"
+               src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=80">
+          <img class="ph ph-b" loading="lazy" alt="Barista pouring coffee"
+               src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80">
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <h2 class="section-title">A tiny room with a <em>very</em> serious roaster.</h2>
+        <p class="lead-text">Maison Éclat began in 2019 with one grinder, one oven and a stubborn idea: coffee should taste like where it grew, and a pastry should taste like butter.</p>
+        <p class="lead-text">We buy directly from farms in Coorg, Chikmagalur and Ethiopia’s Guji zone, and we tell you exactly which one is in your cup.</p>
+        <div class="row g-4 mt-3 stats">
+          <div class="col-4"><strong class="count" data-to="14">0</strong><span>partner farms</span></div>
+          <div class="col-4"><strong class="count" data-to="38">0</strong><span>daily pastries</span></div>
+          <div class="col-4"><strong class="count" data-to="6">0</strong><span>years brewing</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="section menu-section" id="menu">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="section-title">The menu</h2>
+      <p class="lead-text mx-auto" style="max-width:520px">Choose a category. Everything is made in-house and served until the last croissant is gone.</p>
+    </div>
+
+    <div class="menu-filters d-flex justify-content-center flex-wrap gap-2 mb-5" role="tablist">
+      <button class="chip active" data-filter="all">All</button>
+      <button class="chip" data-filter="coffee">Coffee</button>
+      <button class="chip" data-filter="tea">Tea &amp; Cold</button>
+      <button class="chip" data-filter="bakes">Bakes</button>
+    </div>
+
+    <div class="row g-4" id="menuGrid">
+      <!-- Cards are generated by js/main.js from the menuItems array -->
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section" id="gallery">
+  <div class="container">
+    <h2 class="section-title text-center mb-5">Inside the room</h2>
+    <div class="gallery">
+      <button class="g-item g-tall" data-full="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1600&q=80"><img loading="lazy" alt="Cafe counter" src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=700&q=80"></button>
+      <button class="g-item" data-full="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=1600&q=80"><img loading="lazy" alt="Latte art" src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=600&q=80"></button>
+      <button class="g-item" data-full="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1600&q=80"><img loading="lazy" alt="Fresh bread" src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80"></button>
+      <button class="g-item g-wide" data-full="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?auto=format&fit=crop&w=1600&q=80"><img loading="lazy" alt="Seating area" src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?auto=format&fit=crop&w=900&q=80"></button>
+      <button class="g-item" data-full="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1600&q=80"><img loading="lazy" alt="Coffee beans" src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=600&q=80"></button>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section voices" id="voices">
+  <div class="container">
+    <h2 class="section-title text-center mb-5">What guests say</h2>
+    <div id="voiceCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="6000">
+      <div class="carousel-inner text-center">
+        <div class="carousel-item active"><blockquote>The best flat white in Pune, and I will fight anyone who disagrees. The almond croissant is dangerous.</blockquote><cite>Aarav M., regular since 2020</cite></div>
+        <div class="carousel-item"><blockquote>I came for a quick coffee and stayed three hours with a book. They didn’t rush me once.</blockquote><cite>Sneha K., freelance illustrator</cite></div>
+        <div class="carousel-item"><blockquote>The Chikmagalur pour-over tastes like jaggery and orange peel. Ask for it.</blockquote><cite>Rohan D., home brewer</cite></div>
+      </div>
+      <div class="carousel-indicators position-static mt-4">
+        <button data-bs-target="#voiceCarousel" data-bs-slide-to="0" class="active" aria-label="Review 1"></button>
+        <button data-bs-target="#voiceCarousel" data-bs-slide-to="1" aria-label="Review 2"></button>
+        <button data-bs-target="#voiceCarousel" data-bs-slide-to="2" aria-label="Review 3"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT / RESERVE -->
+<section class="section" id="visit">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-5">
+        <h2 class="section-title">Come by.</h2>
+        <ul class="visit-list list-unstyled">
+          <li><i class="bi bi-geo-alt"></i> 12 Lane 5, Koregaon Park, Pune 411001</li>
+          <li><i class="bi bi-clock"></i> Mon–Fri 7:30–21:00<br><span class="ms-4 ps-1">Sat–Sun 8:00–22:30</span></li>
+          <li><i class="bi bi-telephone"></i> +91 20 5555 0142</li>
+          <li><i class="bi bi-envelope"></i> hello@maisoneclat.example</li>
+        </ul>
+      </div>
+      <div class="col-lg-7">
+        <form class="reserve" id="reserveForm" novalidate>
+          <h3>Reserve a table</h3>
+          <div class="row g-3">
+            <div class="col-md-6"><label for="rName" class="form-label">Name</label><input id="rName" class="form-control" required></div>
+            <div class="col-md-6"><label for="rPhone" class="form-label">Phone</label><input id="rPhone" class="form-control" inputmode="tel" required></div>
+            <div class="col-md-4"><label for="rDate" class="form-label">Date</label><input id="rDate" type="date" class="form-control" required></div>
+            <div class="col-md-4"><label for="rTime" class="form-label">Time</label><input id="rTime" type="time" class="form-control" required></div>
+            <div class="col-md-4"><label for="rGuests" class="form-label">Guests</label>
+              <select id="rGuests" class="form-select"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></div>
+          </div>
+          <button class="btn btn-saffron btn-lg mt-4 w-100" type="submit">Request this table</button>
+          <div id="reserveMsg" class="mt-3" role="status"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+    <span class="brand">Maison Éclat</span>
+    <span>© <span id="year"></span> Maison Éclat Café. Photos from Unsplash.</span>
+    <span class="fs-5 d-flex gap-3"><a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a><a href="#" aria-label="X"><i class="bi bi-twitter-x"></i></a></span>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="modal fade" id="lightbox" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered">
+    <div class="modal-content bg-transparent border-0">
+      <img id="lightboxImg" class="img-fluid rounded-4" alt="">
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
